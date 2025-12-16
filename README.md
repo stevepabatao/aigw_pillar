@@ -109,8 +109,4 @@ print(result.answer)
 > Agents are not systems.  
 > Intelligence must be enforced, not hoped for.
 
----
 
-## 📜 License
-
-MIT
